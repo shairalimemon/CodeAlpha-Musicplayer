@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* APP LAYOUT */
+.app {
+  display: flex;
+  width: 90%;
+  max-width: 1000px;
+  height: 600px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+/* PLAYLIST */
+.playlist {
+  width: 35%;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.playlist h2 {
+  margin-bottom: 15px;
+}
+
+.playlist ul {
+  list-style: none;
+}
+
+.playlist li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.playlist li:hover {
+  background: #ff3c78;
+}
+
+/* ACTIVE SONG */
+.playlist li.active {
+  background: #ff3c78;
+}
+
+/* PLAYER */
+.player {
+  width: 65%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.card {
+  width: 80%;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.song-info h2 {
+  margin-bottom: 5px;
+}
+
+#progress {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.controls button {
+  background: #ff3c78;
+  border: none;
+  color: white;
+  padding: 12px 15px;
+  margin: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.controls button:hover {
+  transform: scale(1.1);
+}
+
+#playBtn {
+  background: #00d4ff;
+  transform: scale(1.2);
+}
+
+.volume {
+  margin-top: 15px;
+}

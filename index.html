@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Music Player</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- LEFT PLAYLIST -->
+      <div class="playlist">
+        <h2>🎧 Playlist</h2>
+        <ul id="playlist"></ul>
+      </div>
+
+      <!-- MAIN PLAYER -->
+      <div class="player">
+        <div class="card">
+          <div class="song-info">
+            <h2 id="title">Song Title</h2>
+            <p id="artist">Artist</p>
+          </div>
+
+          <audio id="audio"></audio>
+
+          <!-- Progress -->
+          <input type="range" id="progress" />
+
+          <!-- Controls -->
+          <div class="controls">
+            <button onclick="prevSong()">⏮</button>
+
+            <button id="playBtn" onclick="togglePlay()">▶</button>
+
+            <button onclick="nextSong()">⏭</button>
+          </div>
+
+          <!-- Volume -->
+          <div class="volume">
+            🔊
+            <input type="range" id="volume" min="0" max="1" step="0.1" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
